@@ -332,6 +332,13 @@ $notify_on_change = false;
 # Notify users of password expiration (requires periodic execution of the script)
 $notify_password_expiration = true;
 $notify_password_expiration_days = array(1, 5, 10, 30);
+# Notify users before a configured source's account dormancy date
+$notify_dormancy_enabled = false;
+$notify_dormancy_source = null;
+$notify_dormancy_db_path = null;
+$notify_dormancy_service = '';
+$notify_dormancy_continue = '';
+$notify_dormancy_contact = '';
 # PHPMailer configuration (see https://github.com/PHPMailer/PHPMailer)
 $mail_sendmailpath = '/usr/sbin/sendmail';
 $mail_protocol = 'smtp';
